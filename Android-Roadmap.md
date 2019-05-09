@@ -25,4 +25,74 @@ In last 3 weeks you will get a problem statement on which you have to make a  An
 * First Evaluation on 2 June 2019
 * Prize Distribution from 20 August 2019
 
+# Week one (27 May to 03 June)
+
+In This week we will learn git also know as version control system. Git is a distributed revision control and source code management system with an emphasis on speed. Git was initially designed and developed by Linus Torvalds for Linux kernel development. Git is a free software distributed under the terms of the GNU General Public License version 2. This tutorial explains how to use Git for project version control in a distributed environment while working on web-based and non web-based applications development.  
+
+## Version Control System
+
+Version Control System (VCS) is a software that helps software developers to work together and maintain a complete history of their work.
+
+Listed below are the functions of a VCS −
+
+    Allows developers to work simultaneously.
+    Does not allow overwriting each other’s changes.
+    Maintains a history of every version.
+
+Following are the types of VCS −
+
+    Centralized version control system (CVCS).
+    Distributed/Decentralized version control system (DVCS).
+
+In this chapter, we will concentrate only on distributed version control system and especially on Git. Git falls under distributed version control system.
+
+
+## Advantages of Git
+
+### Free and open source
+
+Git is released under GPL’s open source license. It is available freely over the internet. You can use Git to manage property projects without paying a single penny. As it is an open source, you can download its source code and also perform changes according to your requirements.
+
+### Fast and small
+
+As most of the operations are performed locally, it gives a huge benefit in terms of speed. Git does not rely on the central server; that is why, there is no need to interact with the remote server for every operation. The core part of Git is written in C, which avoids runtime overheads associated with other high-level languages. Though Git mirrors entire repository, the size of the data on the client side is small. This illustrates the efficiency of Git at compressing and storing data on the client side.
+
+### Implicit backup
+
+The chances of losing data are very rare when there are multiple copies of it. Data present on any client side mirrors the repository, hence it can be used in the event of a crash or disk corruption.
+
+### Security
+
+Git uses a common cryptographic hash function called secure hash function (SHA1), to name and identify objects within its database. Every file and commit is check-summed and retrieved by its checksum at the time of checkout. It implies that, it is impossible to change file, date, and commit message and any other data from the Git database without knowing Git.
+
+### No need of powerful hardware
+
+In case of CVCS, the central server needs to be powerful enough to serve requests of the entire team. For smaller teams, it is not an issue, but as the team size grows, the hardware limitations of the server can be a performance bottleneck. In case of DVCS, developers don’t interact with the server unless they need to push or pull changes. All the heavy lifting happens on the client side, so the server hardware can be very simple indeed.
+
+### Easier branching
+
+CVCS uses cheap copy mechanism, If we create a new branch, it will copy all the codes to the new branch, so it is time-consuming and not efficient. Also, deletion and merging of branches in CVCS is complicated and time-consuming. But branch management with Git is very simple. It takes only a few seconds to create, delete, and merge branches.
+
+### General workflow is as follows −
+
+    1. You clone the Git repository as a working copy.
+
+    2. You modify the working copy by adding/editing files.
+
+    3. If necessary, you also update the working copy by taking other developer's changes.
+
+    4. You review the changes before commit.
+
+    5. You commit changes. If everything is fine, then you push the changes to the repository.
+
+    After committing, if you realize something is wrong, then you correct the last commit and push the changes to the repository.
+
+Shown below is the pictorial representation of the work-flow.
+
+![Git workflow](https://www.tutorialspoint.com/git/images/life_cycle.png)
+
+
+
+
+
 
