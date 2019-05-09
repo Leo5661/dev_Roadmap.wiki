@@ -93,6 +93,8 @@ Shown below is the pictorial representation of the work-flow.
 
 
 ## [Git Cheat sheet](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=8&ved=2ahUKEwjJ0dHt_o7iAhXKXisKHZ9uAdoQFjAHegQIAxAC&url=https%3A%2F%2Fwww.atlassian.com%2Fdam%2Fjcr%3A8132028b-024f-4b6b-953e-e68fcce0c5fa%2Fatlassian-git-cheatsheet.pdf&usg=AOvVaw2TdLUeHteS2YU_G9u_-6nP)
+## [Git Video Lecture](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
+## [Git Tutorials](https://www.tutorialspoint.com/git/git_create_operation.htm)
 
 
 
