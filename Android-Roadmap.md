@@ -97,6 +97,29 @@ Shown below is the pictorial representation of the work-flow.
 ## [Git Tutorials](https://www.tutorialspoint.com/git/git_create_operation.htm)
 
 
+# Java
+
+Java programming language was originally developed by Sun Microsystems which was initiated by James Gosling and released in 1995 as core component of Sun Microsystems' Java platform (Java 1.0 [J2SE]).
+
+The latest release of the Java Standard Edition is Java SE 8. With the advancement of Java and its widespread popularity, multiple configurations were built to suit various types of platforms. For example: J2EE for Enterprise Applications, J2ME for Mobile Applications.
+
+The new J2 versions were renamed as Java SE, Java EE, and Java ME respectively. Java is guaranteed to be Write Once, Run Anywhere.
+
+## Tools You Will Need
+
+For performing the examples discussed in this tutorial, you will need a Pentium 200-MHz computer with a minimum of 64 MB of RAM (128 MB of RAM recommended).
+
+You will also need the following softwares −
+
+    Linux 7.1 or Windows xp/7/8 operating system
+    Java JDK 8
+    IntelliJ IDEA or any other text editor
+
+This tutorial will provide the necessary skills to create GUI, networking, and web applications using Java.
+
+# [Java Tutorials](https://www.tutorialspoint.com/java/java_basic_syntax.htm)
+
+
 
 
 
