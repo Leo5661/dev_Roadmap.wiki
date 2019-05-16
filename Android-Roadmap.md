@@ -12,12 +12,6 @@ In first week you will get to learn Java and GitHub, from Second week we will st
 one topic and in the end of every week you will get a MCQ test to check your progress. 
 ### Last Three Weeks
 In last 3 weeks you will get a problem statement on which you have to make a  Android App. which is used to evaluation. 
-
-## Successful student in building App will get chance to win:-
-* 🥇 Google Home Speaker
-* 🥇 Google Developer T-shirts
-*   Google Swags
-*   Visit to Google Office, Gurugram
  
 # Timeline of the Program
 
@@ -25,8 +19,9 @@ In last 3 weeks you will get a problem statement on which you have to make a  An
 * First Evaluation on 2 June 2019
 * Prize Distribution from 20 August 2019
 
-#Mentor
-
+# Mentor for Android:-
+* [Rahul Singh](https://github.com/Leo5661)
+* [Adarsh](https://github.com/itsadarsh8)
 
 # Week one (27 May to 03 June)
 
