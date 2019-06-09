@@ -105,8 +105,6 @@ The new J2 versions were renamed as Java SE, Java EE, and Java ME respectively. 
 
 ## Tools You Will Need
 
-For performing the examples discussed in this tutorial, you will need a Pentium 200-MHz computer with a minimum of 64 MB of RAM (128 MB of RAM recommended).
-
 You will also need the following software's −
 
     Linux or Windows 7/8/10 or OS x 10 or above
